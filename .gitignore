@@ -1,0 +1,68 @@
+# Rust compiled files
+*.exe
+*.pdb
+*.rlib
+*.so
+*.dylib
+*.dll
+
+# Executables (from rustc compilation)
+01_primitive_types
+02_compound_types
+03_functions
+04_ownership
+05_borrowing_references
+06_variables_mutability
+07_constants
+08_shadowing
+09_comments
+10_control_flow
+11_looping
+12_structs
+13_enums
+14_error_handling
+15_collections
+16_pattern_matching
+17_option_result
+18_traits
+19_generics
+20_lifetimes
+21_modules_packages
+22_closures
+23_iterators
+24_smart_pointers
+25_testing
+
+# Exercise executables
+*_ex
+*_exercises
+
+# Cargo stuff (if you use cargo)
+target/
+Cargo.lock
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Task manager data (capstone project)
+tasks.json
+tasks.txt
+*.db
+
+# Debug files
+*.dSYM/
+
+# Temporary files
+*.tmp
+*.bak
+*.old
+
+# OS files
+Thumbs.db
+.Spotlight-V100
+.Trashes
